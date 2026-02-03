@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="欲望中枢" />
+    <meta name="apple-mobile-web-app-title" content="娆叉湜涓灑" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <title>欲望中枢 | THE VAULT 8.0</title>
+    <title>娆叉湜涓灑 | THE VAULT 8.0</title>
     
     <!-- PWA Link -->
-    <link rel="manifest" href="/YW-v7.5-pro/assets/manifest-D9K6hsYz.json" />
+    <link rel="manifest" href="/YW-v8.0-pro/assets/manifest-D9K6hsYz.json" />
     <link rel="apple-touch-icon" href="https://api.dicebear.com/7.x/shapes/svg?seed=vault&backgroundColor=000000&shapeColor=06b6d4" />
     
     <script src="https://cdn.tailwindcss.com"></script>
@@ -80,18 +80,7 @@
         background: transparent;
       }
     </style>
-
-    <script>
-      // 注册 Service Worker
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('./sw.js')
-            .then(reg => console.log('SW Registered', reg))
-            .catch(err => console.log('SW Failed', err));
-        });
-      }
-    </script>
-  <link rel="stylesheet" href="/index.css">
+\n    <!-- Service Worker disabled for GitHub Pages (avoids stale-cache black screen on mobile) -->\n<link rel="stylesheet" href="/index.css">
     <script type="importmap">
     {
       "imports": {
@@ -103,9 +92,10 @@
       }
     }
     </script>
-  <script type="module" crossorigin src="/YW-v7.5-pro/assets/index-B2BX-4u5.js"></script>
+  <script type="module" crossorigin src="/YW-v8.0-pro/assets/index-B2BX-4u5.js"></script>
 </head>
   <body class="bg-cinematic min-h-screen">
     <div id="root"></div>
 </body>
 </html>
+
