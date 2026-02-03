@@ -1,0 +1,25 @@
+
+{
+  "name": "欲望中枢 V8.0",
+  "short_name": "欲望中枢",
+  "description": "亲密互动 AI 指令协议",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=vault&backgroundColor=000000&shapeColor=06b6d4",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=vault&backgroundColor=000000&shapeColor=ec4899",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
